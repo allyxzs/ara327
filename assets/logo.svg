@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <path d="M 40 160 Q 240 20 440 160" fill="none" stroke="#2e86c1" stroke-width="4"/>
+  <path d="M 40 160 Q 240 20 440 160" fill="none" stroke="#aed6f1" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="240" cy="118" r="9" fill="#e74c3c" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="40" cy="160" r="6" fill="#27ae60" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="440" cy="160" r="6" fill="#27ae60" stroke="#ffffff" stroke-width="2"/>
+  <text x="240" y="52" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1a5276" text-anchor="middle">ARA 327</text>
+  <text x="240" y="188" font-family="sans-serif" font-size="15" fill="#555555" text-anchor="middle">Otimização Numérica — “Toda função tem um vale.”</text>
+</svg>
