@@ -1,0 +1,14 @@
+#!/bin/sh
+# ARA 327 — executa o binário compilado (compila primeiro, se necessário).
+# Uso: bin/ara327 [args...]
+set -e
+cd "$(dirname "$0")/.."
+ZIG="${ZIG:-$HOME/zig-0.17.1/zig}"
+if [ ! -x zig-out/bin/ara327 ]; then
+    if [ ! -x "$ZIG" ]; then
+        echo "erro: zig não encontrado em $ZIG (defina a variável ZIG)" >&2
+        exit 1
+    fi
+    "$ZIG" build
+fi
+exec ./zig-out/bin/ara327 "$@"
