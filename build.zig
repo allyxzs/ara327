@@ -55,7 +55,7 @@ pub fn build(b: *std.Build) void {
     // program in their own executable in order to avoid the overhead involved in
     // subprocessing your CLI tool.
     //
-    // If neither case applies you, feel free to delete the declaration you
+    // If neither case applies to you, feel free to delete the declaration you
     // don't need and to put everything under a single module.
     const exe = b.addExecutable(.{
         .name = "ara327",
