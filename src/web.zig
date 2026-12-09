@@ -84,9 +84,9 @@ pub const pagina_html: []const u8 =
     \\</body>
     \\</html>
 ;
+
 /// Extrai um parâmetro da query string (sem decodificação de URL).
 fn parametro(query: []const u8, nome: []const u8) ?[]const u8 {
-
 var it = std.mem.splitScalar(u8, query, '&');
     while (it.next()) |par| {
         const eq = std.mem.indexOfScalar(u8, par, '=') orelse continue;
