@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mlugg/setup-zig@v2
+        with:
+          version: 0.17.1
+      - name: Build
+        run: zig build
+      - name: Testes
+        run: zig build test
+      - name: Demo
+        run: ./zig-out/bin/ara327 demo
+      - name: Versão
+        run: ./zig-out/bin/ara327 --version
