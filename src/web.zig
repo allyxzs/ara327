@@ -24,8 +24,8 @@ pub const pagina_html: []const u8 =
     \\<head>
     \\<meta charset="utf-8">
     \\<title>ARA 327 — Otimização Numérica</title>
-        \\<style>
-\\body { font-family: sans-serif; max-width: 860px; margin: 2em auto; padding: 0 1em; color: #222; }
+    \\<style>
+    \\body { font-family: sans-serif; max-width: 860px; margin: 2em auto; padding: 0 1em; color: #222; }
     \\h1 { color: #1a5276; } h2 { color: #2e86c1; }
     \\code { background: #eef; padding: 0.1em 0.3em; border-radius: 3px; }
     \\pre { background: #f4f6f7; padding: 1em; border-radius: 6px; overflow-x: auto; }
@@ -86,8 +86,8 @@ pub const pagina_html: []const u8 =
 ;
 
 /// Extrai um parâmetro da query string (sem decodificação de URL).
-    fn parametro(query: []const u8, nome: []const u8) ?[]const u8 {
-var it = std.mem.splitScalar(u8, query, '&');
+fn parametro(query: []const u8, nome: []const u8) ?[]const u8 {
+    var it = std.mem.splitScalar(u8, query, '&');
     while (it.next()) |par| {
         const eq = std.mem.indexOfScalar(u8, par, '=') orelse continue;
         if (std.mem.eql(u8, par[0..eq], nome)) return par[eq + 1 ..];
